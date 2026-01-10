@@ -20,3 +20,4 @@ tqdm==4.65.0
 # Jupyter (optional)
 jupyter==1.0.0
 ipykernel==6.25.0
+streamlit
